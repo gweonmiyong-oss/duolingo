@@ -1,0 +1,6 @@
+{
+  "name": "DuoLingo AI - 언어 학습",
+  "description": "듀오링고 스타일의 재미있는 대화형 언어 학습 플랫폼. AI 실시간 회화 롤플레이, 발음 연습, 퀴즈, 단어 맞추기, 하트/스트릭/리그 랭킹 시스템 지원.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
